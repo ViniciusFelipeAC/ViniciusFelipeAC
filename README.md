@@ -1,6 +1,6 @@
 ## Hi there! I'm Vinicius
 
-I'm a Systems Analysis and Development student at Unicesumar, based in Maringá, Brazil. I work with web development, databases and cybersecurity fundamentals, and I'm looking for an internship or junior role in tech.
+I'm a Systems Analysis and Development student at Unicesumar, based in Maringá, Brazil. I work with web development and cybersecurity fundamentals, and I'm looking for an internship or junior role in tech.
 
 My projects, certifications and experience are all on my portfolio:
 
