@@ -6,8 +6,6 @@ My projects, certifications and experience are all on my portfolio:
 
 <a href="https://viniciusfelipeac.github.io" target="_blank"><img src="https://img.shields.io/badge/-Visit%20my%20portfolio-%230c0c0d?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=ViniciusFelipeAC)](https://github.com/anuraghazra/github-readme-stats)
-
 ## Languages and Skills
 
 <div style="display: inline_block"><br>
